@@ -109,7 +109,6 @@ void MainWindow::loadNote() {
         }
 
         QTextStream in(&file);
-        in.setEncoding(QStringConverter::Utf8);
         display->setText(in.readAll());
         file.close();
 
